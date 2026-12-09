@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-keepclassmembers class kotlinx.serialization.json.** { *; }
+-keepclassmembers class ai.storyteller.filmcraft.model.** { *; }
