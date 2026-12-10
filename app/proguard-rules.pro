@@ -1,3 +1,7 @@
--keepattributes *Annotation*
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
+-keepclassmembers class ai.storyteller.filmcraft.core.model.** { *; }
+-keepclassmembers class ai.storyteller.filmcraft.app.** { *; }
 -keepclassmembers class kotlinx.serialization.json.** { *; }
--keepclassmembers class ai.storyteller.filmcraft.model.** { *; }
+-dontwarn androidx.media3.**
+-keep class androidx.media3.effect.** { *; }
+-keep class ai.storyteller.filmcraft.engine.gl.** { *; }

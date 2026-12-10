@@ -22,3 +22,12 @@ dependencyResolutionManagement {
 
 rootProject.name = "FilmCraftAndroid"
 include(":app")
+include(":core:common")
+include(":core:model")
+include(":core:ui")
+include(":data")
+include(":engine")
+include(":feature:home")
+include(":feature:editor")
+include(":feature:export")
+include(":feature:settings")

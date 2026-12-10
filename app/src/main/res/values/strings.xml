@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">FilmCraft</string>
+    <string name="new_project">New project</string>
+    <string name="export_video">Export</string>
+    <string name="settings">Settings</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
 </resources>

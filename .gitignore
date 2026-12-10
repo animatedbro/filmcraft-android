@@ -4,8 +4,10 @@
 /.idea
 .DS_Store
 /build
+*/build
+*/*/build
 /captures
 .externalNativeBuild
 .cxx
-local.properties
-app/build/
+*.keystore
+*.jks
